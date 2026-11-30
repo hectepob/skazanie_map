@@ -63,11 +63,6 @@ body::before {
     width: 100%;
 }
 
-/* Элементы первой строки всегда прижаты к верхнему краю */
-.topRow {
-    align-items: flex-start;
-}
-
 .floorBlock,
 .zoomBlock {
     display: flex;
@@ -747,21 +742,24 @@ input[type="checkbox"]{
     transform: translateY(1px);
 }
 
-.topPanelCenter{
-    flex:1 1 0;
-    min-width:0;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    pointer-events:none;
+.topPanelCenter {
+    position: absolute;
+    top: 5px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 0;
+    overflow: hidden;
+    pointer-events: none;
 }
 
-.currentAreaLabel{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    line-height:1.15;
+.currentAreaLabel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.15;
+    max-width: 100%;
 }
 
 .currentRegion{
