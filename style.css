@@ -63,6 +63,11 @@ body::before {
     width: 100%;
 }
 
+/* Элементы первой строки всегда прижаты к верхнему краю */
+.topRow {
+    align-items: flex-start;
+}
+
 .floorBlock,
 .zoomBlock {
     display: flex;
