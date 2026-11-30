@@ -304,11 +304,28 @@ routeRow.appendChild(routeCloseButton);
     topRow.appendChild(findButton);
 
 // подпись текущей зоны
-    currentAreaLabel = document.createElement("div");
-    currentAreaLabel.className = "currentAreaLabel";
-    centerBlock.appendChild(currentAreaLabel);
-    topRow.appendChild(centerBlock);
-    topRow.appendChild(helpButton);
+currentAreaLabel = document.createElement("div");
+currentAreaLabel.className = "currentAreaLabel";
+centerBlock.appendChild(currentAreaLabel);
+
+topRow.appendChild(helpButton);
+panel.appendChild(centerBlock);
+
+// Позиционируем название в свободном пространстве
+function positionCenterBlock() {
+    const panelRect = panel.getBoundingClientRect();
+    const findRect = findButton.getBoundingClientRect();
+    const helpRect = helpButton.getBoundingClientRect();
+
+    centerBlock.style.left =
+        (findRect.right - panelRect.left + 10) + "px";
+
+    centerBlock.style.right =
+        (panelRect.right - helpRect.left + 10) + "px";
+}
+
+positionCenterBlock();
+window.addEventListener("resize", positionCenterBlock);
     
 // ---------- вторая строка ----------
     bottomRow.appendChild(routeSearchButton);
