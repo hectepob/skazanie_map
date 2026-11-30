@@ -76,7 +76,6 @@ setInterval(function () {
 
     const centerBlock = document.createElement("div");
     centerBlock.className = "topPanelCenter";
-    panel.appendChild(centerBlock);
     
     // ---------- подписи ----------
     const locationLabel = document.createElement("span");
@@ -304,11 +303,11 @@ routeRow.appendChild(routeCloseButton);
     topRow.appendChild(locationInput);
     topRow.appendChild(findButton);
 
-    // подпись текущей зоны
+// подпись текущей зоны
     currentAreaLabel = document.createElement("div");
     currentAreaLabel.className = "currentAreaLabel";
     centerBlock.appendChild(currentAreaLabel);
-
+    topRow.appendChild(centerBlock);
     topRow.appendChild(helpButton);
     
 // ---------- вторая строка ----------
