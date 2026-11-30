@@ -58,7 +58,7 @@ body::before {
 .bottomRow {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 10px;
     width: 100%;
 }
